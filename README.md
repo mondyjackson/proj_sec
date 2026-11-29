@@ -12,7 +12,7 @@ python scripts/restore_final_results.py
 
 The exact uploaded result archive is stored as checksum-verified parts under [submission/results](submission/results). See [SUBMISSION.md](SUBMISSION.md) for the complete handoff, [submission/README.md](submission/README.md) for archive details, and [docs/COVERAGE_REVIEW.md](docs/COVERAGE_REVIEW.md) for exact-text coverage and limitations. The review covers the parsed Description and Remediation fields against an assistant-reviewed reference; it does not establish independent semantic accuracy. Some initial background selections remain.
 
-**M1 Mac setup:** start with [TOMORROW_START_HERE.md](TOMORROW_START_HERE.md).
+
 
 Compare CIS Docker Benchmark requirements with **google/gemma-3-1b-it**, then
 map relevant changes to Hadolint checks and export scan results. Supported
